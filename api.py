@@ -3,7 +3,6 @@ from pydantic import BaseModel
 from weaviate.auth import AuthApiKey
 from weaviate import connect_to_weaviate_cloud
 import weaviate
-from sentence_transformers import SentenceTransformer
 import os
 
 # 🔐 Configura tus credenciales
