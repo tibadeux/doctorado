@@ -1,4 +1,3 @@
 fastapi
 uvicorn
 weaviate-client
-sentence-transformers
