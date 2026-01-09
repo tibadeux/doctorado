@@ -1,6 +1,5 @@
 from fastapi import FastAPI, Request
 from pydantic import BaseModel
-from sentence_transformers import SentenceTransformer
 from weaviate.auth import AuthApiKey
 from weaviate import connect_to_weaviate_cloud
 import weaviate
