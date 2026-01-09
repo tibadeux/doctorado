@@ -9,9 +9,6 @@ import os
 WEAVIATE_URL="https://vn7gc8oyrpsqyvnpiufo9a.c0.us-west3.gcp.weaviate.cloud"
 WEAVIATE_API_KEY="N3NYVXM1ZGFPNWdjZzdKQl91akh6ejd3UXJNYWhyNHN6dndYSGJUaUN1M09lTGFHOVFqd1RvRzBqNmFvPV92MjAw"
 
-# ✅ Cargar modelo de embeddings
-model = SentenceTransformer("all-MiniLM-L6-v2")
-
 # ✅ Inicializar cliente de Weaviate
 client = weaviate.connect_to_weaviate_cloud(
     cluster_url=WEAVIATE_URL,
